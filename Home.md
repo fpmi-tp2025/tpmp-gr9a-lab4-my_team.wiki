@@ -1,2 +1,2 @@
 # Labrabota4
-[student](./lazovik_ignat)
+[student](./Home/lazovik_ignat)
